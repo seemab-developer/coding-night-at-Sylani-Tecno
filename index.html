@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+  <body>
+<!-- <div class="social-navbar nav d-flex justify-content-around align-items-center px-3 " role="navigation" aria-label="social-navbar ">
+        <div class="contact left d-flex align-items-center gap-3 ">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i><span class="contact-text">(123) 456-789</span>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i><span class="contact-text">info.colorlib@gmail.com</span>
+        </div>
+        <div class="right d-flex align-items-center gap-3">
+           <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+           <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+            <i class="fa-brands fa-instalod"></i>
+           <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </div>
+    </div> -->
+
+<nav class="nav-2 navbar navbar-expand-lg navbar-light bg-white justify-content-around d-flex" role="navigation" aria-label="main-navbar">
+  <div class="container-fluid px-3 justify-content-around d-flex ">
+    <a class="navbar-brand" href="#">
+      <img src="img/logo.png" alt="logo" height="40">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Rooms</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" aria-label="search"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-section">
+<h1>WELCOME TO ROBERTO</h1>
+<button class="btn">Discover Now</button>
+</div>
+
+<div class="booking-section d-none d-md-flex justify-content-center align-items-center">
+    <form action="..." class="d-flex gap-4 justify-content-center align-items-center p-4 bg-white booking-form">
+     <div class="form-group d-flex flex-column gap-3">
+        <label for=""><h4>Check In</h4></label>
+        <input type="date">
+     </div>
+
+          <div class="form-group d-flex flex-column gap-3">
+        <label for=""><h4>Check In</h4></label>
+        <input type="date">
+     </div>
+
+        <div class="form-group d-flex flex-column gap-3">
+            <label for=""><h4>Adults</h4></label>
+            <select name="" id="">
+                <option value="">1 Adult</option>
+                <option value="">2 Adults</option>
+                <option value="">3 Adults</option>
+                <option value="">4 Adults</option>
+            </select>
+            </div>
+            <button class="btn">Check Avaliablity</button>
+    </form>
+</div>
+
+<div class="div1 container d-flex gap-5 my-5 justify-content-around align-items-center">
+    <div class="div2">
+<h6 style="color: rgb(0, 172, 78);">About Us</h6>
+<h1>Welcome to <br>
+Roberto Hotel Luxury</h1>
+<p>With over 340 hotels worldwide, NH Hotel Group offers a wide variety of hotels catering for a perfect stay no matter where your destination.</p>
+    </div>
+       <div class=" d-none d-md-flex gap-3">
+         <div class=" d-flex gap-3 flex-column">
+        <div><img src="img/13.webp" alt=""></div>
+        <div ><img src="img/14.webp" alt=""></div>
+    </div>
+    <div class="img1">
+        <img src="img/15.webp" alt="">
+    </div>
+       </div>
+</div>
+
+
+
+<div class="container d-flex gap-4 justify-content-center align-items-center my-5 ">
+  <div class="container row gap-4 d-flex justify-content-center align-items-center">
+  <div class="card card-transparent col-12 col-md-1" style="width: 12rem; height:12rem;">
+    <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+      <img src="img/icon-1.webp" alt="">
+      <h5 class="card-title mt-2">Card title</h5>
+   </div>
+ </div>
+
+<div class="card card-transparent  col-12 col-md-1" style="width: 12rem; height:12rem;">
+    <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+      <img src="img/icon-2.webp" alt="">
+      <h5 class="card-title mt-2">Card title</h5>
+   </div>
+ </div>
+
+ <div class="card card-transparent  col-12 col-md-1" style="width: 12rem; height:12rem;">
+    <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+      <img src="img/icon-3.webp" alt="">
+      <h5 class="card-title mt-2">Card title</h5>
+   </div>
+ </div>
+
+<div class="card card-transparent  col-12 col-md-1" style="width: 12rem; height:12rem;">
+    <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+      <img src="img/icon-4.webp" alt="">
+      <h5 class="card-title mt-2">Card title</h5>
+   </div>
+ </div>
+
+<div class="card card-transparent  col-12 col-md-1" style="width: 12rem; height:10rem;">
+    <div class="card-body d-flex flex-column justify-content-center align-items-center h-100">
+      <img src="img/icon-1.webp" alt="">
+      <h5 class="card-title mt-2">Card title</h5>
+   </div>
+ </div>
+
+</div>
+</div>
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+ <section class="room-hero">
+  <div class="container-fluid px-0">
+    <div class="row g-0 align-items-stretch">
+      <div class="col-12 col-lg-6 hero-image" style="background-image: url('img/17.jpg');"></div>
+
+      <div class="col-12 col-lg-6 hero-panel d-flex align-items-center">
+        <div class="panel-inner container py-5">
+          <h1 class="room-title">Premium King Room</h1>
+
+          <div class="price d-flex align-items-baseline gap-3 mt-3">
+            <span class="amount">400$</span>
+            <small class="per-day text-muted">/ Day</small>
+          </div>
+
+          <ul class="features list-unstyled mt-4">
+            <li><i class="fa-solid fa-check"></i><span><strong>Size</strong> : 30 ft</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Capacity</strong> : Max person 5</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Bed</strong> : King Beds</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Services</strong> : Wifi, Television, Bathroom</span></li>
+          </ul>
+
+          <a href="#" class="btn btn-cta mt-4">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    </div>
+    <div class="carousel-item">
+<section class="room-hero">
+  <div class="container-fluid px-0">
+    <div class="row g-0 align-items-stretch">
+      <div class="col-12 col-lg-6 hero-image" style="background-image: url('img/18.jpg');"></div>
+
+      <div class="col-12 col-lg-6 hero-panel d-flex align-items-center">
+        <div class="panel-inner container py-5">
+          <h1 class="room-title">Premium King Room</h1>
+
+          <div class="price d-flex align-items-baseline gap-3 mt-3">
+            <span class="amount">400$</span>
+            <small class="per-day text-muted">/ Day</small>
+          </div>
+
+          <ul class="features list-unstyled mt-4">
+            <li><i class="fa-solid fa-check"></i><span><strong>Size</strong> : 30 ft</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Capacity</strong> : Max person 5</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Bed</strong> : King Beds</span></li>
+            <li><i class="fa-solid fa-check"></i><span><strong>Services</strong> : Wifi, Television, Bathroom</span></li>
+          </ul>
+
+          <a href="#" class="btn btn-cta mt-4">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    </div>
+  </div>
+</div>
+
+
+<section id="testimonials-copy" class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-5 d-none d-lg-block">
+        <img src="img/download.webp" alt="guest image" class="img-fluid rounded-3 shadow-sm">
+      </div>
+
+      <div class="col-lg-7">
+        <h6 class="text-muted mb-1">Testimonials</h6>
+        <h2 class="mb-4">Our Guests Love Us</h2>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p class="quote">“This can be achieved by applying search engine optimization or popularly known as SEO. This is a marketing strategy which increases the quality and quantity of traffic flow to a particular website via search engines.”</p>
+            <div class="meta">
+              <div class="info">
+                <strong>Robert Downey</strong>
+                <div class="role">CEO Deercreative</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="quote">“Perfect location and great service. The booking process was smooth and the breakfast was delicious.”</p>
+            <div class="meta">
+              <div class="info">
+                <strong>John Smith</strong>
+                <div class="role">Business Guest, UK</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="quote">“Luxury at an affordable price. Will definitely return on my next trip.”</p>
+            <div class="meta">
+              <div class="info">
+                <strong>Maria Lee</strong>
+                <div class="role">Couple, Canada</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+     <main class="cards-grid">
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/9.jpg')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/6.jpg')"></div>
+      <div class="overlay overlay-center teal">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+        <p class="card-excerpt">I focus a lot on helping the first time or inexperienced traveler head out prepared and confident...</p>
+        <a class="cta">Discover Now →</a>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/5.jpg')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+      <div class="circle-cta"></div>
+    </article>
+  </main>
+    </div>
+    <div class="carousel-item">
+     <main class="cards-grid">
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/9.jpg')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/6.jpg')"></div>
+      <div class="overlay overlay-center teal">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+        <p class="card-excerpt">I focus a lot on helping the first time or inexperienced traveler head out prepared and confident...</p>
+        <a class="cta">Discover Now →</a>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/5.jpg')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+      <div class="circle-cta"></div>
+    </article>
+  </main>
+    </div>
+    <div class="carousel-item">
+      <main class="cards-grid">
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/9.jpg')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/18.jpg')"></div>
+      <div class="overlay overlay-center teal">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+        <p class="card-excerpt">I focus a lot on helping the first time or inexperienced traveler head out prepared and confident...</p>
+        <a class="cta">Discover Now →</a>
+      </div>
+    </article>
+
+    <article class="card-feature">
+      <div class="bg" style="background-image:url('img/14.webp')"></div>
+      <div class="overlay overlay-bottom">
+        <div class="card-meta">Entertaiment</div>
+        <h3 class="card-title">Racing Bike</h3>
+      </div>
+      <div class="circle-cta"></div>
+    </article>
+  </main>
+    </div>
+  </div>
+</div>
+
+
+
+
+     <section id="blog-section">
+        <p class="section-subtitle">OUR BLOG</p>
+        <h2 class="section-title">Latest News & Event</h2>
+
+        <div class="blog-container">
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://preview.colorlib.com/theme/roberto/img/bg-img/2.jpg" alt="Dining Room">
+                </div>
+                <div class="blog-content">
+                    <div class="meta-data">
+                        <span class="date">JAN 02, 2019</span>
+                        <span class="category">EVENT</span>
+                    </div>
+                    <h3 class="post-title">Learn How To Motivate Yourself</h3>
+                    <p class="post-excerpt">How many free autoresponders have you tried? And how many emails did you get through using them?</p>
+                    <a href="#" class="read-more">→</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://preview.colorlib.com/theme/roberto/img/bg-img/3.jpg" alt="Hotel Sign">
+                </div>
+                <div class="blog-content">
+                    <div class="meta-data">
+                        <span class="date">JAN 02, 2019</span>
+                        <span class="category">EVENT</span>
+                    </div>
+                    <h3 class="post-title">What If Let You Run The Hubble</h3>
+                    <p class="post-excerpt">My point here is that if you have no clue for the answers above you probably are not operating a followup.</p>
+                    <a href="#" class="read-more">→</a>
+                </div>
+            </div>
+
+            <div class="blog-card">
+                <div class="blog-image">
+                    <img src="https://preview.colorlib.com/theme/roberto/img/bg-img/4.jpg" alt="Person on Bed">
+                </div>
+                <div class="blog-content">
+                    <div class="meta-data">
+                        <span class="date">JAN 02, 2019</span>
+                        <span class="category">EVENT</span>
+                    </div>
+                    <h3 class="post-title">Six Pack Abs The Big Picture</h3>
+                    <p class="post-excerpt">Some good steps to take to ensure you are getting what you need out of a autoresponder include...</p>
+                    <a href="#" class="read-more">→</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact">
+        <div class="left">
+            <h2>Contact Us Now!</h2>
+            <p>Contact (+12) 345-678-9999 to book directly or for advice</p>
+        </div>
+        <div class="right">
+            <button>Contact Now</button>
+        </div>
+    </div>
+        <div class="logos d-none d-md-flex justify-content-center align-items-center gap-4 my-5">
+            <img src="https://preview.colorlib.com/theme/roberto/img/core-img/p1.png" alt="abcd">
+            <img src="https://preview.colorlib.com/theme/roberto/img/core-img/p2.png" alt="abcd">
+            <img src="https://preview.colorlib.com/theme/roberto/img/core-img/p3.png" alt="abcd">
+            <img src="https://preview.colorlib.com/theme/roberto/img/core-img/p4.png" alt="abcd">
+            <img src="https://preview.colorlib.com/theme/roberto/img/core-img/p5.png" alt="abcd">
+
+        </div>
+   <footer class="roberto-footer">
+        <div class="footer-content">
+            <div class="footer-col contact-info">
+                <h2>Roberto</h2>
+                <p>+12 345-678-9999</p>
+                <p>info.colorlib@gmail.com</p>
+                <p class="address">856 Cardia Extension Apt. 356, Lake Deangeloburgh, South Africa</p>
+            </div>
+
+            <div class="footer-col blog-links">
+                <h3>Our Blog</h3>
+                <a href="#">Freelance Design Tricks How</a>
+                <p class="date">Jan 02, 2019</p>
+                <a href="#">Free Advertising For Your Online</a>
+                <p class="date">Jan 02, 2019</p>
+            </div>
+
+            <div class="footer-col navigation-links">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Room</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter">
+                <h3>Subscribe Newsletter</h3>
+                <p>Subscribe our newsletter ger got notification about new updates.</p>
+                <form action="#">
+                    <input type="email" placeholder="Enter your email..">
+                    <button type="submit">GO</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Copyright ©2025 All rights reserved | This template is made with <i class="fa-solid fa-heart"></i> by Colorlib</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+  </body>
+</html>
